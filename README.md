@@ -16,7 +16,6 @@ A real-time web dashboard for displaying CTA bus arrival times at Von Steuben Me
 - Fallback to demo data if API unavailable
 
 ### Admin Console
-- Secure login system (username: `admin`, password: `vonStrong123`)
 - Customize dashboard colors and themes
 - Set custom daily messages
 - Live preview of changes
