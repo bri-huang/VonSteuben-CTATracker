@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Von Steuben CTA Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <div class="title-section">
+                        <h1>Von Steuben Metropolitan Science Center</h1>
+                        <p class="tagline">Bringing the Science Back</p>
+                    </div>
+                </div>
+                <div class="datetime">
+                    <div id="current-time"></div>
+                    <div id="current-date"></div>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="weather-section">
+                    <h2><i class="fas fa-cloud-sun"></i> Weather</h2>
+                    <div id="weather-info">
+                        <div class="weather-loading">Loading weather...</div>
+                    </div>
+                </div>
+
+                <div class="message-section">
+                    <h2><i class="fas fa-bullhorn"></i> Daily Message</h2>
+                    <div id="daily-message">
+                        <p>Welcome to Von Steuben Metropolitan Science Center!</p>
+                        <p>Today's focus: Exploring the wonders of science and discovery.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="arrivals-section">
+                    <h2><i class="fas fa-clock"></i> Bus Arrivals</h2>
+                    <div class="arrivals-grid">
+                        <div class="route-card" id="route-82">
+                            <div class="route-header">
+                                <h3>#82 Kimball-Homan</h3>
+                                <span class="route-direction">Northbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-82">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-82-south">
+                            <div class="route-header">
+                                <h3>#82 Kimball-Homan</h3>
+                                <span class="route-direction">Southbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-82-south">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-92">
+                            <div class="route-header">
+                                <h3>#92 Foster</h3>
+                                <span class="route-direction">Westbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-92">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-92-east">
+                            <div class="route-header">
+                                <h3>#92 Foster</h3>
+                                <span class="route-direction">Eastbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-92-east">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-93">
+                            <div class="route-header">
+                                <h3>#93 California/Dodge</h3>
+                                <span class="route-direction">Northbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-93">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-93-south">
+                            <div class="route-header">
+                                <h3>#93 California/Dodge</h3>
+                                <span class="route-direction">Southbound</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-93-south">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+
+                        <div class="route-card" id="route-brown">
+                            <div class="route-header">
+                                <h3>Brown Line</h3>
+                                <span class="route-direction">Kimball Station</span>
+                            </div>
+                            <div class="arrival-times" id="arrivals-brown">
+                                <div class="loading">Loading...</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>Data provided by CTA • Location: 5039 N. Kimball Avenue, Chicago, IL</p>
+            <p><a href="admin.html" target="_blank" style="color: rgba(255, 255, 255, 0.8); text-decoration: none;">Admin Console</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
